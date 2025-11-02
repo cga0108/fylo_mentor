@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(229, 57%, 11%);
+  font-family: 'Raleway', sans-serif;
+}
+
+.background {
+  background-image: url('images/bg-desktop.png');
+  background-repeat: no-repeat;
+  background-size: auto;
+  background-position: bottom;
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card1, .card2 {
+  background-color: hsl(228, 56%, 26%);
+  border-radius: 10px;
+ 
+  color: white;
+  width: 300px;
+}
+
+.card1 {
+  border-top-right-radius: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 200px;
+  padding: 50px;
+  width: 350px;
+  
+}
+
+.card2 {
+  width: 550px;
+  height: 150px;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: hsl(228, 56%, 26%);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+  margin-top: 58px;
+}
+
+.card2 p {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: hsl(229, 7%, 55%);
+  padding-left: 25px;
+}
+
+.scale-wrapper {
+  position: relative;
+  height: 18px;
+  background-color: #eee;
+  border-radius: 10px;
+  margin-top: 25px;
+  overflow: hidden;
+}
+
+.scale-wrapper p {
+  display: inline-block;
+  margin: 0;
+  font-size: 12px;
+}
+
+.scale-fill {
+  position: absolute;
+  top: 0;
+  left:0;
+  height: 100%;
+  width: 81.5%; /* 815 GB of 1000 GB */
+  background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+  transition: width 0.5s ease;
+  border-radius: 10px 0 0 10px;
+}
+
+.edit {
+  display: flex;
+  gap: 350px;
+  margin-top: 8px;
+}
+
+
+
+
+.images-wrapper {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.img-wrap {
+  background-color: hsl(229, 57%, 11%);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.folder {
+  height: 25px;
+}
+
+.white-box {
+  position: absolute;
+  top: 20%; /* Adjust vertically */
+  right: 150px;;
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  font-size: 16px;
+  width: 200px; /* Slightly wider if needed */
+  text-align: center;
+  margin-right: 42px;
+}
+
+.white-box::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  right: 5px; /* Put the tail at the very right edge */
+  border-width: 10px 10px 0 10px;
+  border-style: solid;
+  border-color: white transparent transparent transparent;
+  color: black;
+}
+
+.white-box h2 {
+  color: black;
+}
+
+span {
+  color: hsl(229, 7%, 55%);
+}
+
+.class {
+  color: white;
+}
+
+
+
+
+
+
+  
